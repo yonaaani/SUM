@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,50,15,175,55,0.3,0.62,low,OK,OK
+top_nav,380,15,1050,50,1.72,0.75,medium,MISMATCH,MISMATCH
+login_btn,1180,15,1240,50,0.06,0.29,medium,MISMATCH,MISMATCH
+hero_headline,60,130,480,280,44.32,7.2,high,OK,OK
+hero_subtext,60,290,540,410,9.13,1.62,medium,MISMATCH,OK
+hero_illustration,540,100,1240,540,21.73,0.72,high,OK,MISMATCH
+cookie_banner,0,565,1280,740,4.86,0.22,medium,MISMATCH,MISMATCH

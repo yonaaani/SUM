@@ -1,0 +1,11 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,25,15,80,65,0.05,0.17,low,OK,OK
+top_nav,100,25,730,55,1.11,0.6,medium,MISMATCH,MISMATCH
+search_icon,1030,20,1075,60,0.03,0.16,low,OK,OK
+signin_btn,1090,25,1140,55,0.02,0.17,medium,MISMATCH,MISMATCH
+signup_btn,1150,20,1230,60,0.05,0.16,high,MISMATCH,MISMATCH
+hero_headline,350,160,920,310,52.77,6.32,high,OK,OK
+hero_subtext,350,320,920,390,9.16,2.35,medium,MISMATCH,OK
+email_input,285,405,555,470,1.47,0.86,medium,MISMATCH,OK
+signup_cta,555,405,760,470,1.49,1.15,high,MISMATCH,MISMATCH
+copilot_btn,780,405,980,470,0.6,0.47,medium,MISMATCH,MISMATCH

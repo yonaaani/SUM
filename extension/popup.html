@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 260px;
+    font-family: 'Segoe UI', sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    padding: 16px;
+  }
+  h2 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #a78bfa;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+  #status {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 14px;
+    min-height: 16px;
+  }
+  #status.ok  { color: #4ade80; }
+  #status.err { color: #f87171; }
+  #status.busy { color: #fbbf24; }
+
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .15s;
+  }
+  .btn:hover { opacity: .85; }
+  #btnAnalyze {
+    background: #7c3aed;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  #btnToggle {
+    background: #374151;
+    color: #d1d5db;
+    margin-bottom: 8px;
+  }
+  #btnClear {
+    background: #1f2937;
+    color: #9ca3af;
+    margin-bottom: 14px;
+  }
+
+  .legend { font-size: 11px; color: #6b7280; }
+  .legend-row { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+  .dot-high   { background: #ef4444; }
+  .dot-medium { background: #f59e0b; }
+  .dot-low    { background: #3b82f6; }
+
+  .opacity-row {
+    display: flex; align-items: center; gap: 8px;
+    margin-bottom: 14px; font-size: 12px; color: #9ca3af;
+  }
+  #opacity { flex: 1; accent-color: #7c3aed; }
+</style>
+</head>
+<body>
+<h2>🔍 SUM Saliency</h2>
+<div id="status">Перевірка сервера...</div>
+
+<button class="btn" id="btnAnalyze">▶ Аналізувати сторінку</button>
+<button class="btn" id="btnToggle">👁 Сховати overlay</button>
+<button class="btn" id="btnClear">✕ Очистити</button>
+
+<div class="opacity-row">
+  <span>Прозорість</span>
+  <input type="range" id="opacity" min="10" max="90" value="55">
+  <span id="opacityVal">55%</span>
+</div>
+
+<div class="legend">
+  <div class="legend-row"><div class="dot dot-high"></div>HIGH — зони найбільшої уваги</div>
+  <div class="legend-row"><div class="dot dot-medium"></div>MEDIUM — помірна увага</div>
+  <div class="legend-row"><div class="dot dot-low"></div>LOW — низька увага</div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

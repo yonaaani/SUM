@@ -1,0 +1,10 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,60,15,195,60,0.08,0.26,low,OK,OK
+search_bar,530,15,1170,60,1.05,0.76,high,MISMATCH,MISMATCH
+voice_search,1185,15,1235,60,0.11,1.02,low,OK,OK
+create_btn,1635,15,1740,60,0.04,0.17,medium,MISMATCH,MISMATCH
+account_avatar,1830,15,1890,65,0.02,0.11,medium,MISMATCH,MISMATCH
+left_sidebar,0,90,240,1070,2.5,0.22,medium,MISMATCH,MISMATCH
+category_filters,270,100,1530,145,5.36,1.95,low,OK,OK
+video_grid_row1,270,165,1900,600,58.44,1.7,high,OK,OK
+video_grid_row2,270,620,1900,1070,22.7,0.64,high,OK,MISMATCH

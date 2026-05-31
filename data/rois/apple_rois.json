@@ -1,0 +1,9 @@
+[
+  {"name": "country_banner", "x1": 0, "y1": 0, "x2": 1280, "y2": 70, "expected": "medium"},
+  {"name": "continue_btn", "x1": 1000, "y1": 15, "x2": 1090, "y2": 55, "expected": "medium"},
+  {"name": "top_nav", "x1": 130, "y1": 75, "x2": 1130, "y2": 110, "expected": "medium"},
+  {"name": "f1_logo_hero", "x1": 480, "y1": 175, "x2": 780, "y2": 245, "expected": "high"},
+  {"name": "race_car_image", "x1": 80, "y1": 250, "x2": 850, "y2": 430, "expected": "high"},
+  {"name": "headline", "x1": 350, "y1": 440, "x2": 920, "y2": 500, "expected": "high"},
+  {"name": "learn_more_cta", "x1": 565, "y1": 555, "x2": 700, "y2": 605, "expected": "high"}
+]

@@ -1,0 +1,11 @@
+[
+  {"name": "logo", "x1": 700, "y1": 25, "x2": 1200, "y2": 95, "expected": "low"},
+  {"name": "subscribe_cta", "x1": 1655, "y1": 30, "x2": 1850, "y2": 75, "expected": "high"},
+  {"name": "search_icon", "x1": 50, "y1": 30, "x2": 90, "y2": 75, "expected": "low"},
+  {"name": "top_nav_links", "x1": 880, "y1": 0, "x2": 1180, "y2": 30, "expected": "low"},
+  {"name": "section_nav", "x1": 290, "y1": 110, "x2": 1530, "y2": 150, "expected": "low"},
+  {"name": "left_column_stories", "x1": 50, "y1": 180, "x2": 700, "y2": 1070, "expected": "medium"},
+  {"name": "main_hero_image", "x1": 730, "y1": 180, "x2": 1340, "y2": 600, "expected": "high"},
+  {"name": "main_hero_headline", "x1": 730, "y1": 620, "x2": 1340, "y2": 730, "expected": "high"},
+  {"name": "right_column_stories", "x1": 1380, "y1": 180, "x2": 1830, "y2": 1070, "expected": "medium"}
+]

@@ -1,0 +1,9 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,290,25,460,75,0.26,0.63,low,OK,OK
+top_nav,1145,30,1495,70,0.15,0.22,medium,MISMATCH,MISMATCH
+get_started_cta,1505,25,1640,75,0.09,0.27,high,MISMATCH,MISMATCH
+hero_headline,305,350,1100,600,56.92,5.93,high,OK,OK
+hero_subtext,305,620,1100,700,9.57,3.12,medium,MISMATCH,OK
+start_reading_cta,305,740,510,820,1.05,1.33,high,MISMATCH,MISMATCH
+hero_illustration,1335,200,1880,870,7.29,0.41,high,MISMATCH,MISMATCH
+footer_links,590,1030,1190,1075,0.15,0.11,low,OK,OK

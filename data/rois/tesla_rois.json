@@ -1,0 +1,11 @@
+[
+  {"name": "logo", "x1": 25, "y1": 25, "x2": 165, "y2": 60, "expected": "low"},
+  {"name": "top_nav", "x1": 700, "y1": 25, "x2": 1230, "y2": 65, "expected": "medium"},
+  {"name": "account_icons", "x1": 1750, "y1": 25, "x2": 1880, "y2": 65, "expected": "low"},
+  {"name": "model_headline", "x1": 770, "y1": 100, "x2": 1140, "y2": 230, "expected": "high"},
+  {"name": "model_subtitle", "x1": 750, "y1": 230, "x2": 1170, "y2": 280, "expected": "medium"},
+  {"name": "order_now_cta", "x1": 770, "y1": 305, "x2": 940, "y2": 365, "expected": "high"},
+  {"name": "test_drive_cta", "x1": 950, "y1": 305, "x2": 1115, "y2": 365, "expected": "high"},
+  {"name": "car_image", "x1": 200, "y1": 400, "x2": 1700, "y2": 850, "expected": "high"},
+  {"name": "bottom_floating_cta", "x1": 800, "y1": 1010, "x2": 1110, "y2": 1070, "expected": "medium"}
+]

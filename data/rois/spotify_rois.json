@@ -1,0 +1,12 @@
+[
+  {"name": "logo", "x1": 20, "y1": 15, "x2": 65, "y2": 60, "expected": "low"},
+  {"name": "home_btn", "x1": 80, "y1": 15, "x2": 130, "y2": 60, "expected": "low"},
+  {"name": "search_bar", "x1": 145, "y1": 15, "x2": 770, "y2": 60, "expected": "high"},
+  {"name": "top_nav_links", "x1": 1230, "y1": 20, "x2": 1525, "y2": 60, "expected": "medium"},
+  {"name": "signup_btn", "x1": 1640, "y1": 18, "x2": 1810, "y2": 65, "expected": "medium"},
+  {"name": "login_btn", "x1": 1820, "y1": 15, "x2": 1900, "y2": 65, "expected": "high"},
+  {"name": "left_sidebar", "x1": 0, "y1": 90, "x2": 350, "y2": 1000, "expected": "medium"},
+  {"name": "trending_grid", "x1": 365, "y1": 110, "x2": 1900, "y2": 460, "expected": "high"},
+  {"name": "popular_artists", "x1": 365, "y1": 480, "x2": 1900, "y2": 870, "expected": "medium"},
+  {"name": "bottom_signup_banner", "x1": 0, "y1": 990, "x2": 1900, "y2": 1080, "expected": "high"}
+]

@@ -1,0 +1,10 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,20,15,100,60,0.09,0.54,low,OK,OK
+search_bar,460,20,1280,70,6.87,3.47,medium,MISMATCH,OK
+create_post_btn,1605,20,1780,70,0.08,0.18,medium,MISMATCH,MISMATCH
+login_btn,1815,20,1900,65,0.03,0.18,high,MISMATCH,MISMATCH
+left_sidebar,0,90,230,1070,4.25,0.39,low,OK,OK
+post_title,280,100,1320,175,15.13,4.02,high,MISMATCH,OK
+post_content,280,195,1320,770,36.52,1.26,high,OK,MISMATCH
+post_actions,280,800,700,850,0.72,0.71,medium,MISMATCH,MISMATCH
+right_sidebar_community,1340,90,1720,350,2.11,0.44,medium,MISMATCH,MISMATCH

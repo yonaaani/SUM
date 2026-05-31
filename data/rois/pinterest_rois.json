@@ -1,0 +1,9 @@
+[
+  {"name": "logo", "x1": 15, "y1": 15, "x2": 65, "y2": 65, "expected": "low"},
+  {"name": "left_sidebar_icons", "x1": 15, "y1": 100, "x2": 65, "y2": 600, "expected": "low"},
+  {"name": "search_bar", "x1": 90, "y1": 20, "x2": 1735, "y2": 70, "expected": "high"},
+  {"name": "account_avatar", "x1": 1745, "y1": 15, "x2": 1810, "y2": 80, "expected": "medium"},
+  {"name": "settings_icon", "x1": 15, "y1": 1010, "x2": 65, "y2": 1060, "expected": "low"},
+  {"name": "image_grid_top", "x1": 110, "y1": 100, "x2": 1820, "y2": 530, "expected": "high"},
+  {"name": "image_grid_bottom", "x1": 110, "y1": 540, "x2": 1820, "y2": 1070, "expected": "medium"}
+]

@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+site_logo,25,10,60,50,0.01,0.1,low,OK,OK
+top_nav,80,10,980,50,0.44,0.25,low,OK,OK
+search_icon,1850,15,1895,50,0.01,0.1,low,OK,OK
+wb_main_logo,760,80,1170,480,8.57,1.08,high,MISMATCH,MISMATCH
+follow_handles,130,540,1840,690,34.83,2.81,medium,OK,OK
+now_playing_section,70,740,920,1070,17.08,1.26,high,MISMATCH,MISMATCH
+movie_favorites_section,950,740,1880,1070,6.67,0.45,high,MISMATCH,MISMATCH

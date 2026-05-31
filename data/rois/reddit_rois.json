@@ -1,0 +1,11 @@
+[
+  {"name": "logo", "x1": 20, "y1": 15, "x2": 100, "y2": 60, "expected": "low"},
+  {"name": "search_bar", "x1": 460, "y1": 20, "x2": 1280, "y2": 70, "expected": "medium"},
+  {"name": "create_post_btn", "x1": 1605, "y1": 20, "x2": 1780, "y2": 70, "expected": "medium"},
+  {"name": "login_btn", "x1": 1815, "y1": 20, "x2": 1900, "y2": 65, "expected": "high"},
+  {"name": "left_sidebar", "x1": 0, "y1": 90, "x2": 230, "y2": 1070, "expected": "low"},
+  {"name": "post_title", "x1": 280, "y1": 100, "x2": 1320, "y2": 175, "expected": "high"},
+  {"name": "post_content", "x1": 280, "y1": 195, "x2": 1320, "y2": 770, "expected": "high"},
+  {"name": "post_actions", "x1": 280, "y1": 800, "x2": 700, "y2": 850, "expected": "medium"},
+  {"name": "right_sidebar_community", "x1": 1340, "y1": 90, "x2": 1720, "y2": 350, "expected": "medium"}
+]

@@ -1,0 +1,10 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,700,25,1200,95,12.9,7.55,low,OK,OK
+subscribe_cta,1655,30,1850,75,0.05,0.11,high,MISMATCH,MISMATCH
+search_icon,50,30,90,75,0.01,0.11,low,OK,OK
+top_nav_links,880,0,1180,30,4.12,9.38,low,OK,OK
+section_nav,290,110,1530,150,5.29,2.18,low,OK,OK
+left_column_stories,50,180,700,1070,20.31,0.72,medium,OK,MISMATCH
+main_hero_image,730,180,1340,600,23.27,1.86,high,OK,OK
+main_hero_headline,730,620,1340,730,3.26,1.0,high,MISMATCH,MISMATCH
+right_column_stories,1380,180,1830,1070,9.73,0.5,medium,MISMATCH,MISMATCH

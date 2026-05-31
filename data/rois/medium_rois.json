@@ -1,0 +1,10 @@
+[
+  {"name": "logo", "x1": 290, "y1": 25, "x2": 460, "y2": 75, "expected": "low"},
+  {"name": "top_nav", "x1": 1145, "y1": 30, "x2": 1495, "y2": 70, "expected": "medium"},
+  {"name": "get_started_cta", "x1": 1505, "y1": 25, "x2": 1640, "y2": 75, "expected": "high"},
+  {"name": "hero_headline", "x1": 305, "y1": 350, "x2": 1100, "y2": 600, "expected": "high"},
+  {"name": "hero_subtext", "x1": 305, "y1": 620, "x2": 1100, "y2": 700, "expected": "medium"},
+  {"name": "start_reading_cta", "x1": 305, "y1": 740, "x2": 510, "y2": 820, "expected": "high"},
+  {"name": "hero_illustration", "x1": 1335, "y1": 200, "x2": 1880, "y2": 870, "expected": "high"},
+  {"name": "footer_links", "x1": 590, "y1": 1030, "x2": 1190, "y2": 1075, "expected": "low"}
+]

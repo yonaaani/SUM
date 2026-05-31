@@ -1,0 +1,12 @@
+[
+  {"name": "promo_banner", "x1": 0, "y1": 0, "x2": 1280, "y2": 40, "expected": "low"},
+  {"name": "logo", "x1": 50, "y1": 60, "x2": 90, "y2": 110, "expected": "low"},
+  {"name": "top_nav", "x1": 105, "y1": 75, "x2": 770, "y2": 110, "expected": "medium"},
+  {"name": "login_btn", "x1": 985, "y1": 75, "x2": 1050, "y2": 110, "expected": "medium"},
+  {"name": "get_notion_cta", "x1": 1065, "y1": 70, "x2": 1235, "y2": 110, "expected": "high"},
+  {"name": "hero_headline", "x1": 290, "y1": 175, "x2": 985, "y2": 290, "expected": "high"},
+  {"name": "hero_subtext", "x1": 290, "y1": 305, "x2": 985, "y2": 400, "expected": "medium"},
+  {"name": "primary_cta", "x1": 460, "y1": 425, "x2": 645, "y2": 480, "expected": "high"},
+  {"name": "secondary_cta", "x1": 660, "y1": 425, "x2": 845, "y2": 480, "expected": "medium"},
+  {"name": "cookie_modal", "x1": 700, "y1": 600, "x2": 1240, "y2": 770, "expected": "medium"}
+]

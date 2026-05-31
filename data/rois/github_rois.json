@@ -1,0 +1,12 @@
+[
+  {"name": "logo", "x1": 25, "y1": 15, "x2": 80, "y2": 65, "expected": "low"},
+  {"name": "top_nav", "x1": 100, "y1": 25, "x2": 730, "y2": 55, "expected": "medium"},
+  {"name": "search_icon", "x1": 1030, "y1": 20, "x2": 1075, "y2": 60, "expected": "low"},
+  {"name": "signin_btn", "x1": 1090, "y1": 25, "x2": 1140, "y2": 55, "expected": "medium"},
+  {"name": "signup_btn", "x1": 1150, "y1": 20, "x2": 1230, "y2": 60, "expected": "high"},
+  {"name": "hero_headline", "x1": 350, "y1": 160, "x2": 920, "y2": 310, "expected": "high"},
+  {"name": "hero_subtext", "x1": 350, "y1": 320, "x2": 920, "y2": 390, "expected": "medium"},
+  {"name": "email_input", "x1": 285, "y1": 405, "x2": 555, "y2": 470, "expected": "medium"},
+  {"name": "signup_cta", "x1": 555, "y1": 405, "x2": 760, "y2": 470, "expected": "high"},
+  {"name": "copilot_btn", "x1": 780, "y1": 405, "x2": 980, "y2": 470, "expected": "medium"}
+]

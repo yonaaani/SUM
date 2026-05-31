@@ -1,0 +1,11 @@
+[
+  {"name": "logo", "x1": 30, "y1": 35, "x2": 175, "y2": 80, "expected": "low"},
+  {"name": "search_bar", "x1": 270, "y1": 35, "x2": 1495, "y2": 85, "expected": "high"},
+  {"name": "search_button", "x1": 1500, "y1": 35, "x2": 1660, "y2": 85, "expected": "high"},
+  {"name": "top_links", "x1": 30, "y1": 0, "x2": 600, "y2": 25, "expected": "low"},
+  {"name": "categories_nav", "x1": 270, "y1": 100, "x2": 1660, "y2": 140, "expected": "medium"},
+  {"name": "hero_banner", "x1": 30, "y1": 170, "x2": 1880, "y2": 620, "expected": "high"},
+  {"name": "hero_headline", "x1": 80, "y1": 280, "x2": 700, "y2": 410, "expected": "high"},
+  {"name": "signin_btn", "x1": 80, "y1": 510, "x2": 200, "y2": 565, "expected": "high"},
+  {"name": "products_grid", "x1": 30, "y1": 750, "x2": 1880, "y2": 1070, "expected": "medium"}
+]

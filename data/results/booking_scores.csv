@@ -1,0 +1,9 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,60,10,250,60,0.07,0.16,low,OK,OK
+top_nav_tabs,60,80,700,130,3.11,2.01,medium,MISMATCH,OK
+signup_btn,1450,15,1700,55,0.08,0.17,medium,MISMATCH,MISMATCH
+hero_headline,60,170,1300,320,41.6,4.63,high,OK,OK
+search_bar,60,380,1690,460,6.1,0.97,high,MISMATCH,MISMATCH
+search_button,1530,380,1690,460,0.09,0.15,high,MISMATCH,MISMATCH
+promo_section,60,600,1690,850,8.01,0.41,medium,MISMATCH,MISMATCH
+categories_grid,60,900,1690,1070,2.48,0.19,low,OK,OK

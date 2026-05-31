@@ -1,0 +1,11 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+ms_logo,30,5,170,35,0.08,0.38,low,OK,OK
+vs_label,180,5,295,35,0.12,0.7,low,OK,OK
+top_nav,305,5,950,35,0.61,0.65,low,OK,OK
+signin_btn,1830,5,1890,30,0.01,0.1,medium,MISMATCH,MISMATCH
+vs_logo_hero,30,130,130,235,0.19,0.37,medium,MISMATCH,MISMATCH
+hero_headline,30,250,700,470,29.49,4.13,high,OK,OK
+hero_subtext,30,480,700,580,16.28,5.02,medium,OK,OK
+people_image,700,70,1900,700,21.96,0.6,high,OK,MISMATCH
+left_sub_nav,30,740,230,1070,1.09,0.34,low,OK,OK
+main_content_heading,250,900,800,980,2.12,0.99,medium,MISMATCH,OK

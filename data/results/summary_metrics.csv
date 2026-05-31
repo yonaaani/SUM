@@ -1,0 +1,18 @@
+metric,SUM,MSI-Net,notes
+AUC,0.9763,0.5698,"higher is better; threshold 0.80"
+NSS,0.5980,0.2660,"higher is better; threshold 0.90"
+CC,0.7870,0.1343,"higher is better; range -1..1"
+SIM,0.6593,0.3086,"higher is better; range 0..1"
+KLD,1.5245,6.4670,"lower is better"
+AUC_std,0.0333,0.2704,standard deviation across 30 images
+NSS_std,0.1887,0.1668,standard deviation across 30 images
+CC_std,0.1094,0.1865,standard deviation across 30 images
+SIM_std,0.0632,0.0978,standard deviation across 30 images
+KLD_std,0.6663,1.9213,standard deviation across 30 images
+N_images,30,30,"15 web + 15 desktop from UEyes"
+match_rate_high_score,0.378,,,attention_score metric
+match_rate_medium_score,0.139,,,attention_score metric
+match_rate_high_density,0.405,,,density metric
+match_rate_medium_density,0.367,,,density metric
+area_score_corr,0.66,,,Pearson r area vs attention_score
+area_density_corr,-0.06,,,Pearson r area vs density

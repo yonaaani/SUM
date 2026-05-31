@@ -1,0 +1,12 @@
+[
+  {"name": "ms_logo", "x1": 30, "y1": 5, "x2": 170, "y2": 35, "expected": "low"},
+  {"name": "vs_label", "x1": 180, "y1": 5, "x2": 295, "y2": 35, "expected": "low"},
+  {"name": "top_nav", "x1": 305, "y1": 5, "x2": 950, "y2": 35, "expected": "low"},
+  {"name": "signin_btn", "x1": 1830, "y1": 5, "x2": 1890, "y2": 30, "expected": "medium"},
+  {"name": "vs_logo_hero", "x1": 30, "y1": 130, "x2": 130, "y2": 235, "expected": "medium"},
+  {"name": "hero_headline", "x1": 30, "y1": 250, "x2": 700, "y2": 470, "expected": "high"},
+  {"name": "hero_subtext", "x1": 30, "y1": 480, "x2": 700, "y2": 580, "expected": "medium"},
+  {"name": "people_image", "x1": 700, "y1": 70, "x2": 1900, "y2": 700, "expected": "high"},
+  {"name": "left_sub_nav", "x1": 30, "y1": 740, "x2": 230, "y2": 1070, "expected": "low"},
+  {"name": "main_content_heading", "x1": 250, "y1": 900, "x2": 800, "y2": 980, "expected": "medium"}
+]

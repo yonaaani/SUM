@@ -1,0 +1,9 @@
+[
+  {"name": "site_logo", "x1": 25, "y1": 10, "x2": 60, "y2": 50, "expected": "low"},
+  {"name": "top_nav", "x1": 80, "y1": 10, "x2": 980, "y2": 50, "expected": "low"},
+  {"name": "search_icon", "x1": 1850, "y1": 15, "x2": 1895, "y2": 50, "expected": "low"},
+  {"name": "wb_main_logo", "x1": 760, "y1": 80, "x2": 1170, "y2": 480, "expected": "high"},
+  {"name": "follow_handles", "x1": 130, "y1": 540, "x2": 1840, "y2": 690, "expected": "medium"},
+  {"name": "now_playing_section", "x1": 70, "y1": 740, "x2": 920, "y2": 1070, "expected": "high"},
+  {"name": "movie_favorites_section", "x1": 950, "y1": 740, "x2": 1880, "y2": 1070, "expected": "high"}
+]

@@ -1,0 +1,9 @@
+[
+  {"name": "logo", "x1": 50, "y1": 15, "x2": 175, "y2": 55, "expected": "low"},
+  {"name": "top_nav", "x1": 380, "y1": 15, "x2": 1050, "y2": 50, "expected": "medium"},
+  {"name": "login_btn", "x1": 1180, "y1": 15, "x2": 1240, "y2": 50, "expected": "medium"},
+  {"name": "hero_headline", "x1": 60, "y1": 130, "x2": 480, "y2": 280, "expected": "high"},
+  {"name": "hero_subtext", "x1": 60, "y1": 290, "x2": 540, "y2": 410, "expected": "medium"},
+  {"name": "hero_illustration", "x1": 540, "y1": 100, "x2": 1240, "y2": 540, "expected": "high"},
+  {"name": "cookie_banner", "x1": 0, "y1": 565, "x2": 1280, "y2": 740, "expected": "medium"}
+]

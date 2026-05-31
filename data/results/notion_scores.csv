@@ -1,0 +1,11 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+promo_banner,0,0,1280,40,2.74,0.55,low,OK,OK
+logo,50,60,90,110,0.03,0.16,low,OK,OK
+top_nav,105,75,770,110,3.51,1.54,medium,MISMATCH,OK
+login_btn,985,75,1050,110,0.04,0.18,medium,MISMATCH,MISMATCH
+get_notion_cta,1065,70,1235,110,0.11,0.16,high,MISMATCH,MISMATCH
+hero_headline,290,175,985,290,37.15,4.76,high,OK,OK
+hero_subtext,290,305,985,400,6.69,1.04,medium,MISMATCH,OK
+primary_cta,460,425,645,480,0.81,0.82,high,MISMATCH,MISMATCH
+secondary_cta,660,425,845,480,0.33,0.33,medium,MISMATCH,MISMATCH
+cookie_modal,700,600,1240,770,1.22,0.14,medium,MISMATCH,MISMATCH

@@ -1,0 +1,12 @@
+[
+  {"name": "logo", "x1": 20, "y1": 15, "x2": 230, "y2": 55, "expected": "low"},
+  {"name": "top_nav", "x1": 240, "y1": 18, "x2": 540, "y2": 55, "expected": "low"},
+  {"name": "search_bar", "x1": 555, "y1": 18, "x2": 1500, "y2": 60, "expected": "medium"},
+  {"name": "login_btn", "x1": 1700, "y1": 18, "x2": 1790, "y2": 60, "expected": "medium"},
+  {"name": "signup_btn", "x1": 1800, "y1": 18, "x2": 1885, "y2": 60, "expected": "high"},
+  {"name": "left_sidebar", "x1": 0, "y1": 75, "x2": 230, "y2": 1070, "expected": "low"},
+  {"name": "page_heading", "x1": 245, "y1": 90, "x2": 600, "y2": 140, "expected": "medium"},
+  {"name": "ask_question_cta", "x1": 1390, "y1": 90, "x2": 1495, "y2": 130, "expected": "high"},
+  {"name": "question_list", "x1": 245, "y1": 220, "x2": 1495, "y2": 1070, "expected": "high"},
+  {"name": "right_sidebar_promo", "x1": 1510, "y1": 90, "x2": 1880, "y2": 1070, "expected": "low"}
+]

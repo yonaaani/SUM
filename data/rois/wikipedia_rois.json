@@ -1,0 +1,11 @@
+[
+  {"name": "wordmark_logo", "x1": 540, "y1": 50, "x2": 740, "y2": 120, "expected": "high"},
+  {"name": "globe_logo", "x1": 530, "y1": 200, "x2": 750, "y2": 410, "expected": "high"},
+  {"name": "ukrainian_link", "x1": 440, "y1": 140, "x2": 560, "y2": 185, "expected": "medium"},
+  {"name": "english_link", "x1": 700, "y1": 140, "x2": 825, "y2": 185, "expected": "medium"},
+  {"name": "language_links_grid", "x1": 380, "y1": 200, "x2": 880, "y2": 440, "expected": "medium"},
+  {"name": "search_input", "x1": 405, "y1": 470, "x2": 800, "y2": 520, "expected": "high"},
+  {"name": "search_button", "x1": 800, "y1": 470, "x2": 855, "y2": 520, "expected": "high"},
+  {"name": "language_dropdown", "x1": 500, "y1": 545, "x2": 760, "y2": 585, "expected": "medium"},
+  {"name": "footer_projects", "x1": 50, "y1": 660, "x2": 1230, "y2": 730, "expected": "low"}
+]

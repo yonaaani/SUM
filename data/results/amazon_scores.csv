@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,10,5,130,35,0.15,0.89,low,OK,OK
+search_bar,180,5,1340,40,1.83,0.93,high,MISMATCH,MISMATCH
+account_cart,1750,5,1910,35,0.05,0.21,medium,MISMATCH,MISMATCH
+product_image,120,140,750,900,25.55,1.1,high,OK,MISMATCH
+product_title_price,830,120,1390,350,34.7,5.58,high,OK,OK
+buy_buttons,1450,200,1700,380,1.1,0.51,high,MISMATCH,MISMATCH
+details_section,130,950,900,1070,0.59,0.13,low,OK,OK

@@ -1,0 +1,10 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,25,25,165,60,0.1,0.43,low,OK,OK
+top_nav,700,25,1230,65,3.86,3.77,medium,MISMATCH,OK
+account_icons,1750,25,1880,65,0.1,0.38,low,OK,OK
+model_headline,770,100,1140,230,27.64,11.9,high,OK,OK
+model_subtitle,750,230,1170,280,8.34,8.22,medium,MISMATCH,OK
+order_now_cta,770,305,940,365,1.66,3.37,high,MISMATCH,OK
+test_drive_cta,950,305,1115,365,1.39,2.9,high,MISMATCH,OK
+car_image,200,400,1700,850,25.62,0.79,high,OK,MISMATCH
+bottom_floating_cta,800,1010,1110,1070,0.27,0.3,medium,MISMATCH,MISMATCH

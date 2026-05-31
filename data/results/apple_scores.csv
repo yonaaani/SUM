@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+country_banner,0,0,1280,70,4.65,0.53,medium,MISMATCH,MISMATCH
+continue_btn,1000,15,1090,55,0.1,0.29,medium,MISMATCH,MISMATCH
+top_nav,130,75,1130,110,2.89,0.85,medium,MISMATCH,OK
+f1_logo_hero,480,175,780,245,6.25,3.05,high,MISMATCH,OK
+race_car_image,80,250,850,430,30.46,2.25,high,OK,OK
+headline,350,440,920,500,18.04,5.4,high,MISMATCH,OK
+learn_more_cta,565,555,700,605,0.97,1.47,high,MISMATCH,MISMATCH

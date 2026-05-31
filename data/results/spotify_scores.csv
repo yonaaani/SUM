@@ -1,0 +1,11 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,20,15,65,60,0.04,0.39,low,OK,OK
+home_btn,80,15,130,60,0.07,0.62,low,OK,OK
+search_bar,145,15,770,60,3.03,2.23,high,MISMATCH,OK
+top_nav_links,1230,20,1525,60,0.13,0.22,medium,MISMATCH,MISMATCH
+signup_btn,1640,18,1810,65,0.06,0.17,medium,MISMATCH,MISMATCH
+login_btn,1820,15,1900,65,0.03,0.13,high,MISMATCH,MISMATCH
+left_sidebar,0,90,350,1000,5.74,0.37,medium,MISMATCH,MISMATCH
+trending_grid,365,110,1900,460,40.12,1.55,high,OK,OK
+popular_artists,365,480,1900,870,39.67,1.37,medium,OK,OK
+bottom_signup_banner,0,990,1900,1080,0.72,0.09,high,MISMATCH,MISMATCH

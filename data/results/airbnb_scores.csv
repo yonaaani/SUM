@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,20,20,130,60,1.37,3.2,low,OK,OK
+top_nav_center,420,5,860,75,9.17,3.05,medium,MISMATCH,OK
+host_cta,950,20,1110,60,0.84,1.34,medium,MISMATCH,OK
+search_bar,205,95,1045,160,7.5,1.41,high,MISMATCH,MISMATCH
+search_button,985,100,1045,155,0.3,0.93,high,MISMATCH,MISMATCH
+section_heading,20,285,320,330,11.64,8.83,medium,OK,OK
+cities_grid,20,410,1200,580,9.13,0.47,low,OK,OK

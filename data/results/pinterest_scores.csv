@@ -1,0 +1,8 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+logo,15,15,65,65,0.08,0.69,low,OK,OK
+left_sidebar_icons,15,100,65,600,0.58,0.47,low,OK,OK
+search_bar,90,20,1735,70,3.55,0.88,high,MISMATCH,MISMATCH
+account_avatar,1745,15,1810,80,0.03,0.16,medium,MISMATCH,MISMATCH
+settings_icon,15,1010,65,1060,0.02,0.13,low,OK,OK
+image_grid_top,110,100,1820,530,57.96,1.61,high,OK,OK
+image_grid_bottom,110,540,1820,1070,30.71,0.69,medium,OK,MISMATCH

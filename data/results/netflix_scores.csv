@@ -1,0 +1,10 @@
+name,x1,y1,x2,y2,score,density,expected,match,match_density
+cookie_banner,70,60,1190,240,44.56,2.26,medium,OK,OK
+cookie_accept,70,175,220,215,0.31,0.52,medium,MISMATCH,MISMATCH
+language_select,940,20,1085,55,0.21,0.43,low,OK,OK
+signin_btn,1100,20,1180,55,0.07,0.27,medium,MISMATCH,MISMATCH
+logo,65,18,195,80,1.19,1.51,low,OK,OK
+hero_headline,200,280,1080,410,18.99,1.7,high,MISMATCH,OK
+hero_subtext,200,430,1080,510,3.16,0.46,medium,MISMATCH,MISMATCH
+email_input,320,540,760,600,0.59,0.23,medium,MISMATCH,MISMATCH
+start_cta,770,540,905,600,0.13,0.16,high,MISMATCH,MISMATCH
